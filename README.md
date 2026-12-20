@@ -9,7 +9,9 @@ influenced by:
 * [http://www.nczonline.net/blog/2009/04/21/computer-science-in-javascript-doubly-linked-lists/](http://www.nczonline.net/blog/2009/04/21/computer-science-in-javascript-doubly-linked-lists/)
 * and [Brophdawg](https://github.com/brophdawg11) for the object structuring pattern
 
-license: The MIT License (MIT)
+License: [MITNC-1.0](LICENSE.txt)
+
+The bundled QUnit files in `test/` retain their [MIT license](https://jquery.org/license/).
 
 author: Chris Braddock ([braddock.chris@gmail.com](mailto:braddock.chris@gmail.com))
 

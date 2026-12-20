@@ -9,7 +9,7 @@
     //     http://www.nczonline.net/blog/2009/04/21/computer-science-in-javascript-doubly-linked-lists/
     //     and Brophdawg (https://github.com/brophdawg11) for the object structuring pattern
     //
-    // license: The MIT License (MIT)
+    // license: MITNC-1.0 (see LICENSE.txt)
     //  author: Chris Braddock (braddock.chris@gmail.com)
 
     // Constructor
